@@ -1,16 +1,14 @@
 # João Lorenzo
 
-Full-stack & AI engineer based in Brazil (UTC-3). I design, build and run production software end to end: data model, APIs, frontend, deploy pipeline and, more and more, the LLM agents and RAG inside the product.
+I lead product and engineering at [SAN Internet](https://saninternet.com), building its AI platform. Founder of [Pyp System](https://pypsystem.com). Brazil (UTC-3).
 
-Founder & Lead Engineer at [Pyp System](https://pypsystem.com), leading a team of 5 that builds production platforms for clients and joint ventures.
+## What I'm building
 
-**Recent work**
-- An omnichannel AI platform (WhatsApp, Instagram, Telegram, web chat): multi-tenant NestJS + PostgreSQL backend, a Python/LangGraph agent engine with agentic RAG, MCP tool calling and multi-provider LLM fallback, and a Go WhatsApp gateway
-- A travel marketplace with split payments and iOS/Android apps, and a fractional real-estate ownership platform
-- Zero-downtime blue-green deploys (Docker, GitHub Actions, nginx) across every product
+- **SAN AI platform**: an AI platform for businesses, with products like Tartini (omnichannel communication and AI team management) and Studio, plus a growing set of AI agents on top of a shared company brain.
+- **Pyp System**: a team of 5 shipping production platforms for clients and joint ventures, including travel marketplaces with iOS/Android apps and a fractional real-estate platform.
 
-**Stack:** TypeScript · NestJS · Vue/Nuxt · React/Next.js · Python (FastAPI, LangGraph) · Go · PostgreSQL · Redis · Qdrant · Docker · GitHub Actions
+## Stack
 
-Most of my work lives in private client and joint-venture repositories.
+TypeScript · NestJS · Vue/Nuxt · React/Next.js · Python · Go · PostgreSQL · Docker
 
-[Website](https://joaolorenzo.com) · [LinkedIn](https://www.linkedin.com/in/joaolorenz) · [Email](mailto:joaolorenzosds@gmail.com)
+[Website](https://joaolorenzo.com) · [LinkedIn](https://www.linkedin.com/in/joaolorenz) · [X](https://x.com/joaolorenzo)
